@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TIGPS Vision Studio - Professional video production, filmmaking and creative storytelling by Jay Snow.">
+<title>TIGPS Vision Studio | Jay Snow</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#101114;color:#fff;font-family:Arial,sans-serif;line-height:1.7}
+header{background:#151619;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;border-bottom:1px solid #34302a}
+.logo{font-size:20px;font-weight:bold;color:#d9b66f}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:13px}
+nav a:hover{color:#d9b66f}
+.hero{min-height:570px;padding:100px 9%;display:flex;align-items:center;background:linear-gradient(90deg,#101114 5%,#101114df 60%,#10111455),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1800') center/cover}
+.hero-content{max-width:720px}
+.tag{color:#d9b66f;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(43px,7vw,78px);line-height:1.1;margin:20px 0}
+.gold{color:#d9b66f}
+p{color:#c4c4c4}
+.btn{display:inline-block;background:#d9b66f;color:#111;padding:13px 24px;text-decoration:none;font-weight:bold;margin:12px 8px 0 0;border-radius:3px}
+.btn-outline{border:1px solid #d9b66f;color:#d9b66f;background:transparent}
+section{padding:80px 9%}
+.heading{text-align:center;margin-bottom:40px}
+.heading h2{font-size:36px}
+.about{background:#191a1f}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.founder{padding:35px;border:1px solid #78623b;background:#202126}
+.services,.portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{padding:28px;background:#1c1e23;border:1px solid #353535}
+.card h3{color:#d9b66f;margin-bottom:10px}
+.number{font-size:30px;color:#d9b66f}
+.project{min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(145deg,#292b30,#151619);border:1px solid #49433a;padding:25px}
+.project h3{color:#d9b66f}
+.contact{text-align:center;background:#191a1f}
+.contact p{margin:10px}
+footer{text-align:center;background:#090a0c;padding:25px;color:#aaa;font-size:13px}
+@media(max-width:700px){
+header{flex-direction:column;gap:12px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+nav a{margin:0}
+.about-grid,.services,.portfolio{grid-template-columns:1fr}
+section{padding:60px 6%}
+.hero{padding:80px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">TIGPS VISION STUDIO</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">CREATIVITY • PASSION • EXCELLENCE</div>
+<h1>YOUR VISION.<br><span class="gold">OUR CREATION.</span></h1>
+<p>We transform ideas into powerful visual stories. Discover professional video production, creative filmmaking and unforgettable storytelling.</p>
+<a class="btn" href="#portfolio">VIEW OUR WORK</a>
+<a class="btn btn-outline" href="https://wa.me/971547090769">CONTACT US</a>
+</div>
+</div>
+
+<section class="about" id="about">
+<div class="about-grid">
+<div>
+<div class="tag">WHO WE ARE</div>
+<h2 style="font-size:36px;margin:15px 0">Welcome to <span class="gold">TIGPS Vision Studio</span></h2>
+<p>TIGPS Vision Studio is a creative video production brand dedicated to turning ideas into meaningful visual experiences. We believe every story deserves to be captured with creativity, passion and excellence.</p>
+<p style="margin-top:15px">From concept to final production, our focus is on creating visuals that connect with audiences and leave lasting impressions.</p>
+</div>
+<div class="founder">
+<div class="tag">MEET THE FOUNDER</div>
+<h2 class="gold" style="font-size:32px;margin:12px 0">Jay Snow</h2>
+<h3>Founder & Video Producer</h3>
+<p style="margin-top:15px">Driven by creativity, storytelling and a passion for visual production.</p>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="heading">
+<div class="tag">WHAT WE DO</div>
+<h2>Our <span class="gold">Services</span></h2>
+<p>Creative video solutions for every story.</p>
+</div>
+<div class="services">
+<div class="card"><div class="number">01</div><h3>Commercial Videos</h3><p>Promotional videos that showcase brands, products and businesses.</p></div>
+<div class="card"><div class="number">02</div><h3>Event Videography</h3><p>Capturing special occasions and unforgettable moments.</p></div>
+<div class="card"><div class="number">03</div><h3>Music Videos</h3><p>Creative visual storytelling for artists and musicians.</p></div>
+<div class="card"><div class="number">04</div><h3>Corporate Videos</h3><p>Professional video presentations for companies and organizations.</p></div>
+<div class="card"><div class="number">05</div><h3>Social Media Videos</h3><p>Engaging content for online platforms and digital audiences.</p></div>
+<div class="card"><div class="number">06</div><h3>Creative Filmmaking</h3><p>Visual storytelling, creative concepts and cinematic production.</p></div>
+</div>
+</section>
+
+<section class="about" id="portfolio">
+<div class="heading">
+<div class="tag">OUR CREATIVE WORK</div>
+<h2>Our <span class="gold">Portfolio</span></h2>
+<p>Explore our video production projects.</p>
+</div>
+<div class="portfolio">
+<div class="project"><h3>Commercial Production</h3><p>Insert your video project here.</p></div>
+<div class="project"><h3>Events & Celebrations</h3><p>Insert your video project here.</p></div>
+<div class="project"><h3>Music & Creative Films</h3><p>Insert your video project here.</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="tag">LET'S CREATE SOMETHING AMAZING</div>
+<h2 style="font-size:38px;margin:15px">Have a project in mind?</h2>
+<p>Let's bring your vision to life. Contact TIGPS Vision Studio today.</p>
+<h3 class="gold" style="margin-top:25px">Jay Snow</h3>
+<p>WhatsApp / Phone: +971 54 709 0769</p>
+<a class="btn" href="https://wa.me/971547090769">MESSAGE US ON WHATSAPP</a>
+<a class="btn btn-outline" href="tel:+971547090769">CALL US</a>
+</section>
+</main>
+
+<footer>
+<p>© 2026 TIGPS Vision Studio. All Rights Reserved.</p>
+<p>Founder: Jay Snow</p>
+</footer>
+</body>
+</html>
